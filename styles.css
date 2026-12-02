@@ -149,8 +149,10 @@ a:hover { color: var(--coral-deep); text-decoration-thickness: 2px; }
 .photo-portrait img { object-position: 50% 15%; }
 .photo-wide { position: relative; }
 .photo-wide img { position: absolute; inset: 0; object-position: 50% 100%; }
+.photo-room img { object-position: 50% 55%; }
 .photo-square { aspect-ratio: 1 / 1; }
 .photo-landscape { aspect-ratio: 3 / 2; }
+.photo-landscape img { object-position: 50% 35%; }
 @media (min-width: 40rem) {
   .photo-wide { aspect-ratio: 16 / 7; }
 }
@@ -310,3 +312,8 @@ a:hover { color: var(--coral-deep); text-decoration-thickness: 2px; }
 .faq details > :not(summary) { margin-left: 0; }
 .faq details[open] summary { padding-bottom: 0.6rem; }
 .faq details > :last-child { margin-bottom: 1.25rem; }
+.faq-group { margin-top: 2.75rem; }
+.faq-group:first-child { margin-top: 0; }
+.faq-group h2 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.cta:not(:has(h2)) { padding-block: clamp(1.75rem, 4vw, 2.5rem); }
+.cta:not(:has(h2)) .actions { margin: 0; }

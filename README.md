@@ -22,34 +22,22 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000, or just open `index.html` in a browser.
 
-## Still to finish
+## Placeholders
 
-Anything unfinished is highlighted in yellow. To list every one:
+There are no unfinished placeholders at the moment. If you add new ones, highlight them with `<mark class="ph">` (or `class="ph-block"` on a paragraph); the styles for these are still in `styles.css`. To list any that remain:
 
 ```
 grep -n 'class="ph' *.html
 ```
 
-At the time of writing these remain:
-
-- `contact.html`: the Google Form link (see below)
-- `privacy.html`: ICO registration number, anything else recorded at first contact, the list of services you use, web host and what it stores, and how you keep information secure
-
-When a placeholder is filled in, delete the `<mark class="ph">` tags around it (or `class="ph-block"` on a paragraph). Once none are left, the `.ph` and `.ph-block` rules in `styles.css` can go too.
-
 ## Contact form
 
-The Contact page has a button that opens a Google Form, so the site needs no server code and sets no cookies itself. To set it up:
-
-1. In Google Forms (signed in to your Workspace account), create a form with name, email, phone (optional) and message.
-2. Check it is accepting responses, then use Send, then the link tab, to copy the form's link.
-3. In `contact.html`, replace `href="#"` on the "Open the contact form" button with that link, and delete the yellow note under it.
-4. In the form's Responses tab, turn on email notifications so you hear about new enquiries.
+The Contact page has a button that opens a Google Form, so the site needs no server code and sets no cookies itself. The form link is in `contact.html` (the "Open the contact form" button). If you ever create a new form, replace that link. Keep the form's fields in line with the privacy notice (name, email, optional phone, message), and keep email notifications for new responses switched on in the form's Responses tab.
 
 ## Photos
 
-- `images/therapy-hero.jpg`: wide photo at the top of the Therapy page (stock photo: keep the licence, and check it covers website use)
-- `images/room.jpg`: your room, on the Therapy page (check you have permission to use it)
+- `images/room.jpg`: your room, wide banner at the top of the Therapy page (check you have permission to use it)
+- `images/session.jpg`: you in the room, in the "Where I work" section of the Therapy page
 - `images/portrait.jpg`: About page
 - `images/bacp-logo.png`: BACP registered member logo, About page (follow BACP's rules for using it)
 
@@ -57,10 +45,10 @@ Resize photos before adding them (around 1800px wide is plenty) and remove locat
 
 ## Before publishing
 
-- Fill in or remove every yellow placeholder.
+- Check no yellow placeholders remain.
 - Check `privacy.html` matches how you actually work, and update it if you add analytics, cookies or new suppliers. Consider having BACP or your insurer look it over.
 - Check the confidentiality wording against BACP and UKCP codes of ethics.
-- Replace `href="#"` on the contact button with your Google Form link.
+- Open the contact form link in a private window to check that it works.
 
 ## Hosting
 
